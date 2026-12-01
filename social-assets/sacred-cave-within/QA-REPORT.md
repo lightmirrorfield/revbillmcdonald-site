@@ -19,10 +19,10 @@ Page: `/reflections/sacred-cave-within/` · Published 2026-11-30 · Approx. 11 m
 | Final signature preserved | YES ("With LOVE, FORGIVENESS & GRATITUDE, / Rev. Bill McDonald / The Pathless Path") |
 | Editorial (not Rev. Bill's) text | "In brief" summary (labelled), "A Question to Carry With You" (two questions), Continue the Journey titles |
 | Related content (3) | Being a Spiritual Householder · Preparing the Heart for a Spiritual Retreat: Emptying the Cup · Oneness (pillar) |
-| Hero image | `/images/the-sacred-cave-within-hero.webp` (+ `.jpg` fallback), 1600 × 900, real photograph of a group beneath a cave overhang, no baked-in text |
-| OG image | `/images/the-sacred-cave-within-og.jpg`, 1200 × 630 |
+| Hero image | `/images/the-sacred-cave-within-hero.webp` (+ `.jpg` fallback), 1600 × 900, no baked-in text. Image supplied by Ragini: a cave opening looking out to Mount Shasta at sunrise. It appears to be a generated illustration rather than a photograph, so it is not a record of a real place |
+| OG image | `/images/the-sacred-cave-within-og.jpg`, 1200 × 630 (same cave-opening image, with title text) |
 | Mount Shasta photo | `/images/the-sacred-cave-within-shasta.webp` (real photo, parking lot cropped out) |
-| Instagram | `/social-assets/sacred-cave-within/the-sacred-cave-within-instagram-1080x1350.jpg` ("Being alone is not the same as being lonely.") |
+| Instagram | `/social-assets/sacred-cave-within/the-sacred-cave-within-instagram-1080x1350.jpg` ("Being alone is not the same as being lonely."; cave-opening image) |
 | Reel cover | `/social-assets/sacred-cave-within/the-sacred-cave-within-reel-cover-1080x1920.jpg` |
 | Quote graphics | `/social-assets/sacred-cave-within/the-sacred-cave-within-quote-loneliness-clothing-1080x1350.jpg` · `…-quote-at-home-1080x1350.jpg` |
 | SEO | Title "The Sacred Cave Within: Solitude vs. Loneliness" · meta description · canonical · Open Graph / Twitter · Article + BreadcrumbList schema (author: Rev. Bill McDonald; no medical schema) · sitemap entry · card on the Reflections index |
@@ -31,7 +31,7 @@ Page: `/reflections/sacred-cave-within/` · Published 2026-11-30 · Approx. 11 m
 
 ## Open items for Rev. Bill / Ragini
 
-1. **Photo permission.** The hero and share image show participants from the November 2026 retreat (small, in a cave). Confirm they are comfortable being shown. A people-free alternative (tall trees) was also prepared.
+1. **Hero image.** The supplied cave image is not a real photograph. If Rev. Bill prefers real photography on the site, the earlier real-photo hero (group at a cave, or tall trees) is easy to swap back. The reel cover and the "at home with our own soul" quote card use a real photo of tall trees; the real cave-group photo is no longer used on this page.
 2. **Crisis-line note.** Left out on purpose. If wanted, add an unattributed line under the wellbeing paragraph (for example 988 in the U.S.; Veterans press 1).
 3. **Retreat invitation module.** Left out for now (it would link to the 2027 retreat page, which is being held back from site-wide linking). Text from the brief is ready to add.
 4. **Social captions** to be written once the article is approved.
