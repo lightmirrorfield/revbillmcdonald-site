@@ -294,7 +294,6 @@
   .reg-card .em{ display:block; font-family:'IBM Plex Mono',monospace; font-size:.74rem; color:var(--ink-soft); margin:.4rem 0 1.2rem; word-break:break-all; }
   .reg-card .em a{ color:inherit; text-decoration:none; border-bottom:1px solid var(--gold); }
   .reg-card .btn{ width:100%; padding:.95rem .8rem; font-size:.68rem; }
-  .btn-gold.is-pending{ background:transparent; border-color:var(--gold); color:var(--ink); cursor:default; }
   .reg-note{ font-family:'IBM Plex Mono',monospace; font-size:.7rem; letter-spacing:.1em; text-transform:uppercase; color:var(--amber); }
   .reg-small{ font-size:.9rem; color:var(--ink-soft); max-width:560px; margin:1.6rem auto 0; line-height:1.6; }
   .reg-small a{ color:var(--ink); }
@@ -681,14 +680,14 @@
 
 <section class="register" id="register">
   <div class="wrap">
-    <div class="reg-note">Registration opens December 10</div>
+    <div class="reg-note">Registration is now open</div>
     <h2 class="display" style="margin-top:.8rem;">If You Feel Called to Join Us</h2>
     <p class="prose" style="font-family:'Cormorant Garamond',serif;font-size:1.25rem;color:var(--ink);">We are intentionally limiting attendance so the gathering can remain personal, connected, and spacious.</p>
-    <p class="k" style="margin-top:2.2rem;margin-bottom:0;">To Register, Beginning December 10th, Contact</p>
+    <p class="k" style="margin-top:2.2rem;margin-bottom:0;">To Register, Contact</p>
   </div>
   <div class="reg-cards">
-    <div class="reg-card"><div class="who">Dr. Pontea</div><span class="em"><a href="mailto:ponteadianati@icloud.com?subject=Mount%20Shasta%20Retreat%20April%2030%20%E2%80%93%20May%204%2C%202027">ponteadianati@icloud.com</a></span><a class="btn btn-gold reg-btn is-pending" href="mailto:ponteadianati@icloud.com?subject=Mount%20Shasta%20Retreat%20April%2030%20%E2%80%93%20May%204%2C%202027" aria-disabled="true" data-open="Email Dr. Pontea to Register">Registration opens December 10</a></div>
-    <div class="reg-card"><div class="who">Kana</div><span class="em"><a href="mailto:kanakoinuma@gmail.com?subject=Mount%20Shasta%20Retreat%20April%2030%20%E2%80%93%20May%204%2C%202027">kanakoinuma@gmail.com</a></span><a class="btn btn-gold reg-btn is-pending" href="mailto:kanakoinuma@gmail.com?subject=Mount%20Shasta%20Retreat%20April%2030%20%E2%80%93%20May%204%2C%202027" aria-disabled="true" data-open="Email Kana to Register">Registration opens December 10</a></div>
+    <div class="reg-card"><div class="who">Dr. Pontea</div><span class="em"><a href="mailto:ponteadianati@icloud.com?subject=Mount%20Shasta%20Retreat%20April%2030%20%E2%80%93%20May%204%2C%202027">ponteadianati@icloud.com</a></span><a class="btn btn-gold reg-btn" href="mailto:ponteadianati@icloud.com?subject=Mount%20Shasta%20Retreat%20April%2030%20%E2%80%93%20May%204%2C%202027">Email Dr. Pontea to Register</a></div>
+    <div class="reg-card"><div class="who">Kana</div><span class="em"><a href="mailto:kanakoinuma@gmail.com?subject=Mount%20Shasta%20Retreat%20April%2030%20%E2%80%93%20May%204%2C%202027">kanakoinuma@gmail.com</a></span><a class="btn btn-gold reg-btn" href="mailto:kanakoinuma@gmail.com?subject=Mount%20Shasta%20Retreat%20April%2030%20%E2%80%93%20May%204%2C%202027">Email Kana to Register</a></div>
   </div>
   <p class="reg-small" style="text-align:center;">This is a spiritual gathering and does not replace medical care. See our <a href="../disclaimer.html">Disclaimer</a>.</p>
 </section>
@@ -772,18 +771,6 @@
 </script>
 <script>
   (function(){
-    /* registration opens December 10, 2026 (Pacific) */
-    var opens = new Date('2026-12-10T00:00:00-08:00').getTime();
-    var btns = document.querySelectorAll('.reg-btn');
-    function settle(){
-      var live = Date.now() >= opens;
-      btns.forEach(function(b){
-        if (live){ b.classList.remove('is-pending'); b.removeAttribute('aria-disabled'); b.textContent = b.getAttribute('data-open'); }
-      });
-    }
-    btns.forEach(function(b){ b.addEventListener('click', function(e){ if (b.getAttribute('aria-disabled') === 'true') e.preventDefault(); }); });
-    settle();
-
     /* countdown to the retreat (Pacific time) */
     var start = new Date('2027-04-30T00:00:00-07:00').getTime(), end = new Date('2027-05-04T23:59:59-07:00').getTime();
     var cd = document.getElementById('countdown'), lab = document.getElementById('cdLabel');
